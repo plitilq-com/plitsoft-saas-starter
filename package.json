@@ -1,0 +1,21 @@
+{
+  "name": "plitsoft-saas-starter",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxi build",
+    "dev": "nuxi dev",
+    "test:e2e": "playwright test",
+    "typecheck": "nuxi typecheck"
+  },
+  "dependencies": {
+    "@nuxt/ui": "^4.6.0",
+    "@nuxtjs/supabase": "^1.5.0",
+    "nuxt": "^4.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.6.0"
+  }
+}
